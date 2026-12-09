@@ -21,9 +21,9 @@ const once = (callback) => {
   };
 };
 
-const sayHi = () => console.log("Hi!");
+
 const sayHiOnce = once(sayHi);
 
 sayHiOnce(); 
 sayHiOnce(); 
-sayHiOnce();
+sayHiOnce(); 
